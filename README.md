@@ -32,7 +32,7 @@ and you would run code inside the Docker container.
 
 ``` bash
 git clone https://github.com/chan-kyle/bios611.git
-cd 611_final_project
+cd bios611
 ```
 
 **Build image:**
