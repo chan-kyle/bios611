@@ -41,15 +41,10 @@ cd 611_final_project
 docker build --platform linux/amd64 -t coffee .
 ```
 
-Run project: start container and run the project with make, removes
-container once finishes
-
-``` bash
-docker run --rm --platform linux/amd64 -v "$(pwd)":/home/rstudio/project coffee make
+**Run project:** start a container, build the whole project with `make`, and remove the container when it finishes.
 
 ```bash
-cd ~/project
-make
+docker run --rm --platform linux/amd64 -v "$(pwd)":/home/rstudio/project coffee make
 ```
 
 ## 2. Project Structure
